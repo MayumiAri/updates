@@ -3,16 +3,16 @@
   "channel": "stable",
   "releases": {
     "windows-x64": {
-      "version": "0.4.1",
-      "build": 7,
-      "notes": "点击模式图头像即可切换细胞类型。优化检查器展开时的画面移动和底栏布局，新增培养皿底色选项，修复基因组加载名称。关于页现可手动检查更新。",
-      "url": "https://updates.altias.top/cell-dish/0.4.1/windows-x64.zip"
+      "version": "0.4.2",
+      "build": 8,
+      "notes": "新版主页可在培养皿、基因库、挑战、成就和探索之间滑动切换。新增成就进度，探索页直接展示版本、制作人员和社区链接。挑战暂未开放。",
+      "url": "https://updates.altias.top/cell-dish/0.4.2/windows-x64.zip"
     },
     "android-arm64": {
-      "version": "0.4.1",
-      "build": 7,
-      "notes": "点击模式图头像即可切换细胞类型。优化检查器展开时的画面移动和横屏底栏，新增培养皿底色选项，修复基因组加载名称。关于页现可手动检查更新。",
-      "url": "https://updates.altias.top/cell-dish/0.4.1/android-arm64.apk"
+      "version": "0.4.2",
+      "build": 8,
+      "notes": "新版主页可在培养皿、基因库、挑战、成就和探索之间滑动切换。新增成就进度，探索页直接展示版本、制作人员和社区链接。挑战暂未开放。",
+      "url": "https://updates.altias.top/cell-dish/0.4.2/android-arm64.apk"
     }
   }
 }
